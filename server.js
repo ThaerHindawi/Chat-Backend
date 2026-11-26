@@ -4,7 +4,7 @@ const PORT = process.env.PORT || 3001;
 
 const {createSuperAdmin, createMaxFileSize, createOTPEmailInfo, createWebsiteSettings, createPageSEO, createWebsiteInfo} = require("./src/seeders/seeders.js");
 
-// connect to mongo and start server on porn 3001
+// connect to mongo and start server on port 3001
 connection
   .connect()
   .then(
