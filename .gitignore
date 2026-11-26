@@ -1,0 +1,9 @@
+node_modules
+
+uploads/*/*
+
+.env
+
+backups
+backups/*.zip
+config/firebase-service-account.json
